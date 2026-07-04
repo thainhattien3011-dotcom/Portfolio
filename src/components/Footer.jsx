@@ -47,7 +47,7 @@ const Footer = () => {
           {/* Social Links */}
           <div className="flex justify-center lg:justify-start space-x-11 text-2xl">
             <a
-              href="https://github.com/thainhattien"
+              href="https://github.com/thainhattien3011-dotcom/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-custom-gray hover:text-custom-green-light transition-all duration-300"
