@@ -37,7 +37,7 @@ Tôi là một lập trình viên web với kinh nghiệm thực tiễn trong c�
 ## 📫 Liên hệ
 
 - Email: [thainhattien3011@gmail.com]  
-- GitHub: [https://github.com/ThainhatTien]
+- GitHub: [[https://github.com/ThainhatTien](https://github.com/thainhattien3011-dotcom/)]
 - LinkedIn: [https://www.linkedin.com/in/th%C3%A1i-nh%E1%BA%ADt-ti%E1%BA%BFn-0486962a8/]
 
 ---
